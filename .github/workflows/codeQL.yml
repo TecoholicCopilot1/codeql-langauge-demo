@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        language: ['cpp', 'javascript', 'python'] 
+        language: ['cpp', 'javascript', 'python']
     permissions:
       # required for all workflows
       security-events: write
@@ -23,10 +23,10 @@ jobs:
       - name: Initialize CodeQL
         uses: github/codeql-action/init@v1
         with:
-         languages: ${{ matrix.language }} 
+         languages: ${{ matrix.language }}
 
       - name: Perform CodeQL Analysis
         uses: github/codeql-action/analyze@v1
         with:
-         category: @/language:$ {{ matrix.language }}
-         language: ${{ matrix.language }} 
+         category: "/language: ${{ matrix.language }}
+         language: ${{ matrix.language }}
